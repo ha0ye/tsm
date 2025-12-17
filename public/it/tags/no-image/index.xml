@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>No-Image on Magnolia</title>
+    <link>http://localhost:1313/it/tags/no-image/</link>
+    <description>Recent content in No-Image on Magnolia</description>
+    <generator>Hugo</generator>
+    <language>it-IT</language>
+    <copyright>Designed with [Hugo](https://gohugo.io/) by [Ludovico Caluori](https://github.com/ololiuhqui) 🎨 
+
+ Licensed under [MIT license](https://github.com/ololiuhqui/magnolia-free-hugo-theme/blob/main/LICENSE.md) 📄</copyright>
+    <lastBuildDate>Sat, 28 Sep 2024 12:24:45 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/it/tags/no-image/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Una Poesia Sui Fiori</title>
+      <link>http://localhost:1313/it/posts/una-poesia-sui-fiori/</link>
+      <pubDate>Sat, 28 Sep 2024 12:24:45 +0200</pubDate>
+      <guid>http://localhost:1313/it/posts/una-poesia-sui-fiori/</guid>
+      <description>Il Fiore che oggi sorride Il fiore che oggi sorride domani morirà ciò che desideriamo durevole ci tenta e va via. Che cosa è la gioia del mondo? Un lampo che irride alla notte, breve come la propria luce. Nel pomeriggio di autunno il giorno diventa più solenne e sereno: c’è un’armonia e una lucentezza nel cielo che d’estate non si sente né si vede, come se non potesse esistere, come se non fosse mai esistita!</description>
+    </item>
+  </channel>
+</rss>
